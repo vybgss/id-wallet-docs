@@ -37,7 +37,7 @@
 
     <main class="wrap wrap-narrow">
       <section class="page-hero">
-        <span class="eyebrow plain">Last updated: November 3, 2026</span>
+        <span class="eyebrow plain">Last updated: November 10, 2026</span>
         <h1><span class="gradient-text">Privacy Policy</span></h1>
         <p class="lead">How <strong>ID Wallet</strong> handles your information.</p>
       </section>
@@ -80,7 +80,8 @@
           <strong>ID Wallet</strong> does not require you to create an account or provide any
           personally identifiable information such as your name, email address, or phone number.
           Your card data (including titles, QR code and barcode contents, code formats, expiration
-          dates, locations, colors, and icons) is stored in your own iCloud account and synced to
+          dates, locations, colors, icons, and whether a card is locked or has an arrival reminder)
+          is stored in your own iCloud account and synced to
           your devices that are signed in to the same Apple Account. We do not have access to it.
         </p>
         <p>
@@ -121,15 +122,21 @@
           the photo in Apple's photo picker. The app receives only the photo you select, reads the
           code from it on your device, and does not keep the photo. It does not access the rest of
           your photo library.</li>
-          <li><strong>Location Services (When In Use):</strong> Used only when you choose to add
-          a location to a card for lock screen relevance, to show your current position on the
-          map. The place you choose (its name and coordinates) is saved with the card and synced
-          through iCloud like the rest of the card. Its coordinates are included only in passes you
-          export to Apple Wallet. The app does not track your location in the background.</li>
+          <li><strong>Location Services (When In Use):</strong> Used when you choose to add
+          a location to a card, to show your current position on the map. The place you choose (its
+          name and coordinates) is saved with the card and synced through iCloud like the rest of
+          the card. Its coordinates are included only in passes you export to Apple Wallet. If you
+          turn on an arrival reminder for a card (ID Wallet Pro), iOS watches for your arrival at
+          that place on your device and shows the reminder; the app itself does not receive or
+          record your location, and no location data is sent to us. The app does not track your
+          location in the background.</li>
           <li><strong>Notifications:</strong> Used for expiry reminders three days before and on
-          the day a card expires. Reminders are scheduled on your device and show the card's
-          title; no notification server is involved. You can turn them off in the app's
-          settings.</li>
+          the day a card expires, and for arrival reminders you turn on. Reminders are scheduled on
+          your device and show the card's title and place; no notification server is involved. You
+          can turn them off in the app.</li>
+          <li><strong>Face ID or Touch ID:</strong> Used only if you lock the app or a card
+          (ID Wallet Pro). iOS checks your face, fingerprint or passcode; the app only learns
+          whether the check succeeded and never receives biometric data.</li>
         </ul>
         <p>
           You can use the app without granting these permissions. Denying permissions will only
@@ -166,7 +173,8 @@
         </p>
         <ul>
           <li><strong>iCloud:</strong> stores your cards and syncs them between your devices.</li>
-          <li><strong>App Store:</strong> processes purchases of Apple Wallet exports. We do not
+          <li><strong>App Store:</strong> processes purchases of Apple Wallet exports and
+          ID Wallet Pro, and tells the app on each of your devices that Pro is unlocked. We do not
           receive your payment details; the app only learns that a purchase succeeded.</li>
           <li><strong>Apple Maps:</strong> shows maps and finds places when you add a location to
           a card, and shows the map on a card's screen. Place searches and map locations are sent
