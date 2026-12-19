@@ -393,6 +393,7 @@ p {
 .icon-badge {
   display: inline-grid;
   place-items: center;
+  flex: none;
   width: 40px;
   height: 40px;
   border-radius: 11px;
