@@ -4,13 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>ID Wallet – Support</title>
-    <meta name="description" content="Help for ID Wallet: adding cards, showing codes, Apple Wallet passes, iCloud sync, widgets, Siri and contact details." />
+    <meta name="description" content="Help for ID Wallet: adding cards, folders, showing codes, Apple Wallet passes, ID Wallet Pro, iCloud sync, widgets, Siri, reminders and contact details." />
     <meta name="theme-color" content="#f7f1f6" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#1a1e45" media="(prefers-color-scheme: dark)" />
     <meta name="apple-itunes-app" content="app-id=6754035427" />
     <link rel="canonical" href="https://vybgss.github.io/id-wallet-docs/support.html" />
-    <link rel="icon" type="image/png" href="assets/app-icon.png" />
-    <link rel="apple-touch-icon" href="assets/app-icon.png" />
+    <link rel="icon" href="assets/favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png" media="(prefers-color-scheme: light)" />
+    <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-dark.png" media="(prefers-color-scheme: dark)" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
     <link rel="stylesheet" href="assets/style.css" />
   </head>
   <body>
@@ -18,9 +21,13 @@
       <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" /></symbol>
       <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3" /><path d="M3.5 7.5l8.5 6 8.5-6" /></symbol>
       <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" /></symbol>
+      <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5H9l2 2h7.5A2.5 2.5 0 0 1 21 9.5v7a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 16.5z" /></symbol>
       <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M3 9a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3z" /><path d="M3 11h5a4 4 0 0 0 8 0h5" /></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z" /></symbol>
+      <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6z" /><path d="M9 8V6.5a3 3 0 0 1 6 0V8" /></symbol>
       <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 19a5 5 0 0 1-.6-10A6.5 6.5 0 0 1 19 10.5 4.3 4.3 0 0 1 17.7 19z" /></symbol>
       <symbol id="i-widgets" viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2" /><rect x="13" y="3" width="8" height="8" rx="2" /><rect x="3" y="13" width="8" height="8" rx="2" /><rect x="13" y="13" width="8" height="8" rx="2" /></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" /></symbol>
       <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="3" /><path d="M8 10V7a4 4 0 0 1 8 0v3" /></symbol>
       <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0 5 5L21 13l-8 8-2.5-2.5L4 12l-1-1 7-7 1.6 1.6a4 4 0 0 0 3.1.7z" /></symbol>
     </svg>
@@ -52,10 +59,13 @@
         </p>
         <nav class="chips" aria-label="Topics">
           <a class="chip" href="#getting-started">Getting Started</a>
+          <a class="chip" href="#folders">Folders</a>
           <a class="chip" href="#apple-wallet">Apple Wallet</a>
+          <a class="chip" href="#pro">ID Wallet Pro</a>
           <a class="chip" href="#purchases">Purchases</a>
           <a class="chip" href="#sync">iCloud &amp; Data</a>
           <a class="chip" href="#widgets">Widgets, Siri &amp; Reminders</a>
+          <a class="chip" href="#language">Language</a>
           <a class="chip" href="#permissions">Permissions</a>
           <a class="chip" href="#troubleshooting">Troubleshooting</a>
         </nav>
@@ -70,8 +80,8 @@
               <ol>
                 <li>Tap <strong>+</strong> on the home screen (or <strong>Scan a Code</strong> if your wallet is empty).</li>
                 <li>Choose <strong>Scan Code</strong>, <strong>Choose from Photos</strong>, or <strong>Enter Manually</strong>.</li>
-                <li>Give the card a name. For codes that contain a web address, ID Wallet suggests one.</li>
-                <li>Optionally pick a color and icon, set an expiry date, or add a location.</li>
+                <li>Check the card's name. When you scan a card or pick a photo of it, ID Wallet fills in the name and expiry date from the picture; for codes that contain a web address, it suggests a name.</li>
+                <li>Optionally pick a color and icon, a folder, an expiry date, or a location.</li>
                 <li>Tap <strong>Add</strong>. The card opens, ready to show or add to Apple Wallet.</li>
               </ol>
             </div>
@@ -80,10 +90,22 @@
             <summary>Which codes are supported?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
             <div class="answer">
               <p>
-                QR codes and common barcodes: EAN-13, EAN-8, UPC-E, Code 128, Code 39, Code 93,
-                ITF-14, PDF417 and Aztec. When you type a number, ID Wallet picks the barcode type
-                for you (13 digits — EAN-13, 8 digits — EAN-8, anything else — Code 128), and you can
-                change it in the editor.
+                QR codes, Data Matrix and common barcodes: EAN-13, EAN-8, UPC-E, Code 128, Code 39,
+                Code 93, ITF-14, PDF417 and Aztec. When you type a number, ID Wallet picks the barcode
+                type for you (13 digits — EAN-13, 8 digits — EAN-8, other numbers — Code 128), and you
+                can change it in the editor.
+              </p>
+            </div>
+          </details>
+          <details class="faq">
+            <summary>How are the name and expiry date filled in?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <div class="answer">
+              <p>
+                When you scan a card or pick a photo of it, ID Wallet reads the text printed next to the
+                code — on your iPhone — and fills in the card's name, expiry date and icon. It only fills
+                empty fields, so check them before you tap <strong>Add</strong>. It works when the name
+                and the code are in the same picture; a screenshot of just the code gives you the code
+                only. On iOS 26 with Apple Intelligence, the model on your iPhone picks the name and icon.
               </p>
             </div>
           </details>
@@ -92,8 +114,8 @@
             <div class="answer">
               <p>
                 Yes. Choose <strong>Choose from Photos</strong> and pick the screenshot or photo with
-                the code. ID Wallet reads the code on your iPhone. It only receives the photo you pick,
-                not your library, and doesn't keep the photo.
+                the code. ID Wallet reads it on your iPhone. It only receives the photo you pick, not
+                your library, and doesn't keep the photo.
               </p>
             </div>
           </details>
@@ -111,13 +133,24 @@
             </div>
           </details>
           <details class="faq">
-            <summary>How do I edit or delete a card?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <summary>Why don't my cards show their codes in the list?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <div class="answer">
+              <p>
+                To keep the list tidy and private, codes on the cards in the list are off at first. Tap
+                the sort button next to <strong>+</strong> and turn on <strong>Show Codes on Cards</strong>,
+                or the same switch in <strong>Settings</strong>. Locked cards keep their codes hidden either way.
+              </p>
+            </div>
+          </details>
+          <details class="faq">
+            <summary>How do I edit, share or delete a card?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
             <div class="answer">
               <p>
                 Open the card and tap <strong>Edit</strong> to change its name, code, color, icon,
-                expiry date or location. To delete it, tap <strong>⋯</strong> and choose
-                <strong>Delete Card</strong>, or long-press the card on the home screen. Deleting a card
-                doesn't remove a pass you added to Apple Wallet — remove that in the Wallet app.
+                folder, expiry date or location. Tap <strong>⋯</strong> for <strong>Copy Code</strong>,
+                <strong>Share Card</strong> (a picture of the card with its code) and
+                <strong>Delete Card</strong>. You can also long-press a card on the home screen. Deleting
+                a card doesn't remove a pass you added to Apple Wallet — remove that in the Wallet app.
               </p>
             </div>
           </details>
@@ -133,6 +166,66 @@
         </div>
       </section>
 
+      <section class="faq-group" id="folders" aria-labelledby="folders-title">
+        <h2 class="section-label" id="folders-title"><span class="icon-badge small" style="--badge: #1aa7d6"><svg class="i"><use href="#i-folder" /></svg></span>Folders</h2>
+        <div class="faq-list surface">
+          <details class="faq">
+            <summary>How do I create a folder?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <div class="answer">
+              <p>
+                Tap the sort button next to <strong>+</strong> on the home screen and choose
+                <strong>New Folder</strong>. Once you have folders, they appear in a row above your
+                cards, with <strong>All</strong> first; tap a folder to see only its cards, or tap
+                <strong>+</strong> at the end of the row to add another.
+              </p>
+            </div>
+          </details>
+          <details class="faq">
+            <summary>How do I put cards in a folder?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <div class="answer">
+              <ul>
+                <li>Long-press a card and choose <strong>Move to Folder</strong>.</li>
+                <li>Or open the card and tap its <strong>Folder</strong>, or pick one in the editor.</li>
+                <li>To move several at once, long-press a folder in the row and choose <strong>Choose Cards</strong>.</li>
+              </ul>
+              <p>In <strong>All</strong> and in search, each card shows its folder under its name.</p>
+            </div>
+          </details>
+          <details class="faq">
+            <summary>Can ID Wallet sort my cards for me?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <div class="answer">
+              <p>
+                Yes, on an iPhone with Apple Intelligence turned on. Tap the sort button next to
+                <strong>+</strong> and choose <strong>Sort Automatically</strong>. Apple Intelligence
+                suggests a folder for each card that isn't in one yet, from its name and place, on your
+                iPhone — nothing leaves it. Nothing changes until you confirm, cards already in a folder
+                stay where they are, and you can rename the new folders later. Without Apple
+                Intelligence, the option isn't shown.
+              </p>
+            </div>
+          </details>
+          <details class="faq">
+            <summary>How do I rename, reorder or delete a folder?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <div class="answer">
+              <p>
+                Long-press a folder in the row for <strong>Rename</strong> and <strong>Delete Folder</strong>.
+                To change the order, hold a folder and drag it along the row. Deleting a folder keeps its
+                cards: they stay in <strong>All</strong>.
+              </p>
+            </div>
+          </details>
+          <details class="faq">
+            <summary>Do folders sync to my other devices?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <div class="answer">
+              <p>
+                With ID Wallet Pro, yes: folders, their order and which cards are in them sync through
+                iCloud together with your cards. Without Pro, they stay on this iPhone.
+              </p>
+            </div>
+          </details>
+        </div>
+      </section>
+
       <section class="faq-group" id="apple-wallet" aria-labelledby="apple-wallet-title">
         <h2 class="section-label" id="apple-wallet-title"><span class="icon-badge small" style="--badge: #1d1d1f"><svg class="i"><use href="#i-wallet" /></svg></span>Apple Wallet</h2>
         <div class="faq-list surface">
@@ -140,7 +233,7 @@
             <summary>How do I add a card to Apple Wallet?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
             <div class="answer">
               <ol>
-                <li>Open the card and tap <strong>Add to Apple Wallet</strong>.</li>
+                <li>Open the card and tap <strong>Add to Apple Wallet</strong> at the bottom.</li>
                 <li>Confirm the one-time purchase for this pass. The price is shown in the app.</li>
                 <li>Check the pass preview and tap <strong>Add</strong>.</li>
               </ol>
@@ -171,10 +264,21 @@
             <summary>Why does my barcode look different in Wallet?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
             <div class="answer">
               <p>
-                Apple Wallet supports QR, PDF417, Aztec and Code 128 codes. Other barcodes, such as
-                EAN-13 or UPC, are drawn as Code 128 with the same number, in Wallet and in the app.
-                Most checkout scanners read it; if one doesn't, the cashier can type the number shown
-                under the code.
+                Apple Wallet supports only QR, PDF417, Aztec and Code 128 codes. In a pass, other barcodes,
+                such as EAN-13 or UPC, become Code 128 with the same number, and Data Matrix becomes a QR
+                code. ID Wallet itself always shows the original code. Most checkout scanners read the
+                pass; if one doesn't, show the code from ID Wallet, or the cashier can type the number
+                shown under it.
+              </p>
+            </div>
+          </details>
+          <details class="faq">
+            <summary>Does the Face ID lock protect a pass in Apple Wallet?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <div class="answer">
+              <p>
+                No. The lock protects codes inside ID Wallet. A pass you add to Apple Wallet is shown by
+                the Wallet app, which doesn't use ID Wallet's lock. For a card that must stay private,
+                keep it in ID Wallet only.
               </p>
             </div>
           </details>
@@ -191,21 +295,108 @@
         </div>
       </section>
 
-      <section class="faq-group" id="purchases" aria-labelledby="purchases-title">
-        <h2 class="section-label" id="purchases-title"><span class="icon-badge small" style="--badge: #2fb350"><svg class="i"><use href="#i-wallet" /></svg></span>Purchases</h2>
+      <section class="faq-group" id="pro" aria-labelledby="pro-title">
+        <h2 class="section-label" id="pro-title"><span class="icon-badge small" style="--badge: #f59e0b"><svg class="i"><use href="#i-star" /></svg></span>ID Wallet Pro</h2>
         <div class="faq-list surface">
           <details class="faq">
-            <summary>What do I pay for?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <summary>What's in ID Wallet Pro?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
             <div class="answer">
+              <ul>
+                <li><strong>Face ID lock:</strong> lock the whole app, or only the cards you choose, with Face ID, Touch ID or your passcode.</li>
+                <li><strong>Arrival reminders:</strong> a notification with the right card when you arrive at its place.</li>
+                <li><strong>iCloud sync:</strong> your cards and folders on all your devices signed in to the same Apple Account.</li>
+              </ul>
               <p>
-                Only for adding a card to Apple Wallet: each pass is a one-time purchase. Everything else
-                — cards, scanning, widgets, Siri, reminders and iCloud sync — is included. There are no
-                subscriptions.
+                Pro is a one-time purchase, not a subscription. Buy it in <strong>Settings → ID Wallet Pro</strong>,
+                or when you turn on a Pro feature. The price is shown in the app in your currency.
               </p>
             </div>
           </details>
           <details class="faq">
-            <summary>I paid but didn't finish adding the pass. Did I lose it?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <summary>How do I lock the app or a card?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <div class="answer">
+              <p>
+                To lock the whole app, turn on <strong>Lock with Face ID</strong> in Settings (Touch ID on
+                iPhones without Face ID). ID Wallet then asks for it every time you open the app, hides
+                your cards behind the lock in the app switcher, and widgets hide all codes.
+              </p>
+              <p>
+                To lock one card, like an ID or a membership, open it, tap <strong>Edit</strong> and turn
+                on <strong>Lock with Face ID</strong>. A locked card hides its code on the card, in search
+                and in widgets, and shows it only after Face ID, Touch ID or your passcode.
+              </p>
+              <p>
+                A lock needs Face ID, Touch ID or a passcode set up in the Settings app. If Face ID doesn't
+                recognize you, enter your passcode.
+              </p>
+            </div>
+          </details>
+          <details class="faq">
+            <summary>How do arrival reminders work?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <div class="answer">
+              <p>
+                Open a card that has a location, tap <strong>Edit</strong> and turn on
+                <strong>Remind on Arrival</strong>. Each time you arrive at that place, you get a
+                notification with the card; tap it to show the code full screen.
+              </p>
+              <p>
+                iOS watches for your arrival on your iPhone, so ID Wallet never sees where you are. It
+                needs location access while using the app with <strong>Precise Location</strong> on, and
+                notifications. Up to 20 cards can have arrival reminders; if you turn on more, the cards
+                you used most recently get them.
+              </p>
+            </div>
+          </details>
+          <details class="faq">
+            <summary>I bought Pro. How do I get it on another device or a new iPhone?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <div class="answer">
+              <p>
+                Pro unlocks on every device signed in to the same Apple Account. If it doesn't show as
+                unlocked, open <strong>Settings</strong> and tap <strong>Restore Purchases</strong>. You
+                won't be charged again.
+              </p>
+            </div>
+          </details>
+          <details class="faq">
+            <summary>Can my family use Pro?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <div class="answer">
+              <p>
+                Yes. ID Wallet Pro supports Family Sharing: up to five family members in your Family
+                Sharing group get Pro too, on their own Apple Accounts. Their cards stay their own.
+              </p>
+            </div>
+          </details>
+          <details class="faq">
+            <summary>What happens to my cards if Pro is no longer active?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <div class="answer">
+              <p>
+                For example, after a refund. Your cards stay on your iPhone. Locks you set stay on and keep
+                protecting your codes; you can only turn them off. Arrival reminders and iCloud sync stop,
+                and the cards already in iCloud stay there until Pro is active again.
+              </p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section class="faq-group" id="purchases" aria-labelledby="purchases-title">
+        <h2 class="section-label" id="purchases-title"><span class="icon-badge small" style="--badge: #2fb350"><svg class="i"><use href="#i-bag" /></svg></span>Purchases</h2>
+        <div class="faq-list surface">
+          <details class="faq">
+            <summary>What do I pay for?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <div class="answer">
+              <p>There are two kinds of in-app purchases, and no subscriptions:</p>
+              <ul>
+                <li><strong>Apple Wallet pass:</strong> each card you add to Apple Wallet is a one-time purchase for that pass.</li>
+                <li><strong>ID Wallet Pro:</strong> a one-time purchase for the Face ID lock, arrival reminders and iCloud sync.</li>
+              </ul>
+              <p>
+                Cards, scanning, folders, widgets, Siri and expiry reminders come with the app.
+              </p>
+            </div>
+          </details>
+          <details class="faq">
+            <summary>I paid for a pass but didn't finish adding it. Did I lose it?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
             <div class="answer">
               <p>
                 No. A purchase is used only after the pass is actually saved in Wallet. If you cancel,
@@ -215,12 +406,22 @@
             </div>
           </details>
           <details class="faq">
+            <summary>My purchase is waiting for approval.<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <div class="answer">
+              <p>
+                With Ask to Buy, a family organizer approves the purchase first. As soon as it's approved,
+                Pro unlocks, or the pass purchase is kept for you to add the pass.
+              </p>
+            </div>
+          </details>
+          <details class="faq">
             <summary>Can I restore purchases on a new iPhone?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
             <div class="answer">
               <p>
-                Each purchase pays for one pass, so passes you already added stay in Apple Wallet and
-                there's nothing to restore. An unused purchase stays on the iPhone where you made it: it
-                doesn't move to other devices, and it's lost if you delete the app.
+                ID Wallet Pro, yes: tap <strong>Restore Purchases</strong> in Settings. Pass purchases
+                don't need restoring: each pays for one pass, and passes you already added stay in Apple
+                Wallet. An unused pass purchase stays on the iPhone where you made it: it doesn't move to
+                other devices, and it's lost if you delete the app.
               </p>
             </div>
           </details>
@@ -243,9 +444,11 @@
             <summary>Do my cards sync between devices?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
             <div class="answer">
               <p>
-                Yes. Cards sync automatically through iCloud to your iPhones signed in to the same Apple
-                Account. <strong>Settings → iCloud Sync</strong> shows whether iCloud is available. If
-                you're not signed in to iCloud, cards are kept on your iPhone only.
+                With ID Wallet Pro, yes: cards and folders sync automatically through iCloud to your
+                devices signed in to the same Apple Account. <strong>Settings → iCloud Sync</strong> shows
+                whether it's on. Without Pro, or if you're not signed in to iCloud, cards are kept on your
+                iPhone only. When you buy Pro, the cards on your iPhone are merged with the ones already
+                in iCloud.
               </p>
             </div>
           </details>
@@ -253,8 +456,9 @@
             <summary>A card doesn't show up on my other iPhone.<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
             <div class="answer">
               <p>
-                Make sure both iPhones are signed in to the same Apple Account and are online, then open
-                ID Wallet on each. Syncing can take a few minutes.
+                Sync needs ID Wallet Pro. Make sure both iPhones are signed in to the same Apple Account
+                and are online, then open ID Wallet on each. Syncing can take a few minutes. If you use
+                an older version of ID Wallet on one of them, update it from the App Store.
               </p>
             </div>
           </details>
@@ -262,18 +466,22 @@
             <summary>I deleted a card, but it came back.<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
             <div class="answer">
               <p>
-                The card was still on another of your iPhones and synced back from there. Delete it on
-                each iPhone where it appears.
+                With iCloud sync on, deleting a card deletes it on your other devices too. If it came
+                back, it was still on a device with an older version of ID Wallet, which doesn't know
+                about deleted cards, and synced back from there. Update the app there, or delete the card
+                on each device where it appears.
               </p>
             </div>
           </details>
           <details class="faq">
-            <summary>What happens if I delete the app?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <summary>What happens if I delete the app or get a new iPhone?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
             <div class="answer">
               <p>
-                Your cards stay in iCloud and come back when you reinstall ID Wallet. Unused purchases,
-                recent-use order and settings are kept only on the iPhone, so they're lost. Passes in
-                Apple Wallet aren't affected.
+                With ID Wallet Pro, your cards and folders stay in iCloud and come back when you install
+                ID Wallet again and Pro is restored. Without Pro, cards live only on your iPhone and in
+                its backups: setting up a new iPhone from a backup brings them along, but deleting the app
+                deletes them. Unused pass purchases, the recent-use order and settings are kept only on
+                the iPhone. Passes in Apple Wallet aren't affected.
               </p>
             </div>
           </details>
@@ -281,9 +489,10 @@
             <summary>Who can see my cards?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
             <div class="answer">
               <p>
-                Only you. There's no account, and cards are stored in your own iCloud. Card data reaches
-                our server only when you add a card to Apple Wallet, to sign the pass, and isn't kept.
-                Read the <a href="privacy-policy.html">Privacy Policy</a> for details.
+                Only you. There's no account, and cards are stored on your iPhone and, with Pro, in your
+                own iCloud. Card data reaches our server only when you add a card to Apple Wallet, to
+                sign the pass, and isn't kept. Read the <a href="privacy-policy.html">Privacy Policy</a>
+                for details.
               </p>
             </div>
           </details>
@@ -298,7 +507,7 @@
             <div class="answer">
               <ol>
                 <li>Touch and hold the Home Screen (or the Lock Screen and tap <strong>Customize</strong>), then tap <strong>Edit</strong> → <strong>Add Widget</strong> and choose <strong>ID Wallet</strong>.</li>
-                <li>Pick <strong>Card</strong> for one card (Home Screen or Lock Screen) or <strong>Cards</strong> for up to six.</li>
+                <li>Pick <strong>Card</strong> for one card (Home Screen or Lock Screen) or <strong>Cards</strong> for four (medium) or six (large).</li>
                 <li>To choose specific cards, touch and hold the widget and tap <strong>Edit Widget</strong>. Otherwise it shows the cards you used most recently.</li>
               </ol>
             </div>
@@ -308,8 +517,9 @@
             <div class="answer">
               <p>
                 Codes are hidden while your iPhone is locked, so nobody can use them from your Lock Screen
-                or StandBy. Unlock your iPhone to see them. Lock Screen widgets show only a card's icon and
-                name; tap one to open the code.
+                or StandBy; unlock your iPhone to see them. Lock Screen widgets show only a card's icon and
+                name; tap one to open the code. Locked cards never show their code in a widget, and with
+                the app lock on, no widget does.
               </p>
             </div>
           </details>
@@ -340,7 +550,35 @@
               <p>
                 If a card has an expiry date, ID Wallet notifies you at 9:00 three days before it expires
                 and on the day itself. Tap the notification to open the card. You can turn reminders off in
-                <strong>Settings → Expiry Reminders</strong>.
+                <strong>Settings → Expiry Reminders</strong>. Arrival reminders are part of
+                <a href="#pro">ID Wallet Pro</a>.
+              </p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section class="faq-group" id="language" aria-labelledby="language-title">
+        <h2 class="section-label" id="language-title"><span class="icon-badge small" style="--badge: #4f4cc9"><svg class="i"><use href="#i-globe" /></svg></span>Language</h2>
+        <div class="faq-list surface">
+          <details class="faq">
+            <summary>Which languages does ID Wallet speak?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <div class="answer">
+              <p>
+                English, German, French, Ukrainian, Spanish, Japanese and Portuguese. ID Wallet uses your
+                iPhone's language, or English if it isn't one of these. Widgets, reminders and Siri
+                phrases follow the same language.
+              </p>
+            </div>
+          </details>
+          <details class="faq">
+            <summary>How do I change the language?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <div class="answer">
+              <p>
+                Open <strong>Settings → Language</strong> in ID Wallet and pick one; the app switches right
+                away. You can also change it in the iPhone <strong>Settings</strong> app under
+                <strong>Apps → ID Wallet → Language</strong>, shown when your iPhone has more than one
+                preferred language.
               </p>
             </div>
           </details>
@@ -348,14 +586,15 @@
       </section>
 
       <section class="faq-group" id="permissions" aria-labelledby="permissions-title">
-        <h2 class="section-label" id="permissions-title"><span class="icon-badge small" style="--badge: #4f4cc9"><svg class="i"><use href="#i-lock" /></svg></span>Permissions</h2>
+        <h2 class="section-label" id="permissions-title"><span class="icon-badge small" style="--badge: #5b5bd6"><svg class="i"><use href="#i-lock" /></svg></span>Permissions</h2>
         <div class="faq-list surface">
           <details class="faq">
             <summary>Why does ID Wallet ask for camera access?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
             <div class="answer">
               <p>
-                Only to scan codes. Codes are recognized on your iPhone, and no photos or video are saved
-                or sent. Without camera access you can still pick a photo or type the code.
+                To scan codes, and to read the card's name and expiry date from the same view. Both happen
+                on your iPhone, and no photos or video are saved or sent. Without camera access you can
+                still pick a photo or type the code.
               </p>
             </div>
           </details>
@@ -363,8 +602,10 @@
             <summary>Why does ID Wallet ask for my location?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
             <div class="answer">
               <p>
-                Only to show where you are on the map when you add a place to a card. You can also search
-                for the place instead. ID Wallet doesn't track your location in the background.
+                To show where you are on the map when you add a place to a card — you can also search for
+                the place instead — and for arrival reminders, which need Precise Location. iOS checks
+                your arrival on your iPhone; ID Wallet never sees where you are and doesn't track your
+                location in the background.
               </p>
             </div>
           </details>
@@ -372,7 +613,17 @@
             <summary>Why does ID Wallet ask to send notifications?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
             <div class="answer">
               <p>
-                For expiry reminders. ID Wallet asks the first time you save a card with an expiry date.
+                For expiry reminders and arrival reminders. ID Wallet asks the first time you save a card
+                with an expiry date or turn on an arrival reminder.
+              </p>
+            </div>
+          </details>
+          <details class="faq">
+            <summary>Why does ID Wallet ask to use Face ID?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <div class="answer">
+              <p>
+                Only for the app lock and card locks of ID Wallet Pro. iOS checks your face; ID Wallet
+                only learns whether the check succeeded.
               </p>
             </div>
           </details>
@@ -382,7 +633,9 @@
               <p>
                 Open the iPhone <strong>Settings</strong> app, scroll down to <strong>Apps → ID Wallet</strong>
                 (on older iOS versions, just <strong>ID Wallet</strong>), and turn on Camera, Location or
-                Notifications.
+                Notifications. For arrival reminders, choose <strong>Location → While Using the
+                App</strong> and turn on <strong>Precise Location</strong>. Face ID for ID Wallet is in
+                <strong>Settings → Face ID &amp; Passcode → Other Apps</strong>.
               </p>
             </div>
           </details>
@@ -403,6 +656,16 @@
             </div>
           </details>
           <details class="faq">
+            <summary>The name or date filled in from the card is wrong.<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <div class="answer">
+              <p>
+                Just change it in the editor before you tap <strong>Add</strong>, or later with
+                <strong>Edit</strong>. Text on cards varies a lot, so ID Wallet asks you to check what it
+                filled in.
+              </p>
+            </div>
+          </details>
+          <details class="faq">
             <summary>Adding to Apple Wallet fails.<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
             <div class="answer">
               <p>
@@ -419,6 +682,36 @@
                 Open the code full screen so it's at maximum brightness, and hold the iPhone still a few
                 centimeters from the scanner. Old laser scanners can't read screens at all — then the
                 cashier can type the number shown under the code.
+              </p>
+            </div>
+          </details>
+          <details class="faq">
+            <summary>I didn't get an arrival reminder.<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <div class="answer">
+              <p>
+                Check that the card has a location and <strong>Remind on Arrival</strong> is on, that
+                ID Wallet may use your location with <strong>Precise Location</strong> on and send
+                notifications, and that Focus doesn't silence it. iOS notices an arrival when you get to
+                the place, which can take a moment, and only if you weren't there already.
+              </p>
+            </div>
+          </details>
+          <details class="faq">
+            <summary>I don't see Sort Automatically.<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <div class="answer">
+              <p>
+                Automatic sorting uses Apple Intelligence, so it appears only on an iPhone that supports
+                Apple Intelligence, with iOS 26 or later and Apple Intelligence turned on in Settings. You
+                can always create folders yourself with <strong>New Folder</strong>.
+              </p>
+            </div>
+          </details>
+          <details class="faq">
+            <summary>A locked card's code shows on my other device.<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <div class="answer">
+              <p>
+                Older versions of ID Wallet don't know card locks. Update ID Wallet from the App Store on
+                each device that syncs your cards.
               </p>
             </div>
           </details>
@@ -454,8 +747,9 @@
           <a href="mailto:volodymyr.sichka@gmail.com">Contact</a>
         </nav>
         <p class="legal">
-          © 2026 Volodymyr Sichka. Apple, Apple Wallet, Apple Watch, iCloud, iPhone and Siri are
-          trademarks of Apple Inc., registered in the U.S. and other countries and regions.
+          © 2026 Volodymyr Sichka. Apple, Apple Wallet, Apple Watch, Apple Intelligence, Face ID,
+          iCloud, iPhone, Siri and Touch ID are trademarks of Apple Inc., registered in the U.S. and
+          other countries and regions.
         </p>
       </div>
     </footer>

@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>ID Wallet – All Your Cards in One Wallet</title>
-    <meta name="description" content="ID Wallet keeps loyalty cards, memberships, tickets and passes on your iPhone. Scan a code, show it at checkout in a tap, or add any card to Apple Wallet." />
+    <meta name="description" content="ID Wallet keeps loyalty cards, memberships, tickets and passes on your iPhone. Scan a code, sort cards into folders, show a code at checkout in a tap, or add any card to Apple Wallet." />
     <meta name="theme-color" content="#f7f1f6" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#1a1e45" media="(prefers-color-scheme: dark)" />
     <meta name="apple-itunes-app" content="app-id=6754035427" />
@@ -14,9 +14,14 @@
     <meta property="og:description" content="Loyalty cards, memberships, tickets and passes. Show them in a tap or add them to Apple Wallet." />
     <meta property="og:url" content="https://vybgss.github.io/id-wallet-docs/marketing.html" />
     <meta property="og:image" content="https://vybgss.github.io/id-wallet-docs/assets/social-card.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="675" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" type="image/png" href="assets/app-icon.png" />
-    <link rel="apple-touch-icon" href="assets/app-icon.png" />
+    <link rel="icon" href="assets/favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png" media="(prefers-color-scheme: light)" />
+    <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-dark.png" media="(prefers-color-scheme: dark)" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
     <link rel="stylesheet" href="assets/style.css" />
   </head>
   <body>
@@ -24,12 +29,17 @@
       <symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M8 12h8" /></symbol>
       <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M3 9a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3z" /><path d="M3 11h5a4 4 0 0 0 8 0h5" /></symbol>
       <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></symbol>
+      <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5H9l2 2h7.5A2.5 2.5 0 0 1 21 9.5v7a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 16.5z" /></symbol>
       <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 2-.9 2-2 0-.5-.2-1-.5-1.3-.3-.4-.5-.8-.5-1.3 0-1.1.9-2 2-2h2.4A4.6 4.6 0 0 0 21 9.8C21 6 17 3 12 3z" /><path d="M7.5 11.5h.01M10 7.5h.01M15 7.5h.01" stroke-width="3" /></symbol>
       <symbol id="i-widgets" viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2" /><rect x="13" y="3" width="8" height="8" rx="2" /><rect x="3" y="13" width="8" height="8" rx="2" /><rect x="13" y="13" width="8" height="8" rx="2" /></symbol>
       <symbol id="i-wave" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 10v4" /></symbol>
       <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9" /><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0" /></symbol>
       <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 19a5 5 0 0 1-.6-10A6.5 6.5 0 0 1 19 10.5 4.3 4.3 0 0 1 17.7 19z" /></symbol>
-      <symbol id="i-contrast" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" /></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" /></symbol>
+      <symbol id="i-faceid" viewBox="0 0 24 24"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M9 9v1.5M15 9v1.5M12 9v4h-1M9 15.5a4.2 4.2 0 0 0 6 0" /></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-10.5a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z" /><circle cx="12" cy="10.5" r="2.3" /></symbol>
+      <symbol id="i-infinity" viewBox="0 0 24 24"><path d="M7.5 15.5a3.5 3.5 0 1 1 0-7c2.5 0 6.5 7 9 7a3.5 3.5 0 1 0 0-7c-2.5 0-6.5 7-9 7z" /></symbol>
+      <symbol id="i-family" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2" /><path d="M3 20a6 6 0 0 1 12 0M16 5.2a3 3 0 0 1 0 5.6M18 14.2a5.5 5.5 0 0 1 3 5.8" /></symbol>
       <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6z" /><path d="M9 12l2 2 4-4" /></symbol>
       <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" /></symbol>
       <symbol id="i-tram" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="13" rx="3" /><path d="M5 10h14M9 20l1-4M15 20l-1-4" /></symbol>
@@ -74,41 +84,50 @@
               <a class="btn btn-secondary" href="#features">See What It Does</a>
             </div>
             <p class="fine-print">
-              For iPhone with iOS 17.6 or later · Adding a card to Apple Wallet is an in-app
-              purchase
+              For iPhone with iOS 17.6 or later · In-app purchases for Apple Wallet passes and
+              ID Wallet Pro
             </p>
           </div>
 
           <div class="stack-stage">
-            <ul class="stack" aria-label="Example cards in ID Wallet">
-              <li class="card-face purple">
-                <div class="card-top"><span class="glyph"><svg class="i"><use href="#i-tram" /></svg></span>Metro Pass</div>
-              </li>
-              <li class="card-face green">
-                <div class="card-top"><span class="glyph"><svg class="i"><use href="#i-cart" /></svg></span>Supermarket Bonus</div>
-              </li>
-              <li class="card-face teal">
-                <div class="card-top"><span class="glyph"><svg class="i"><use href="#i-books" /></svg></span>Public Library<span class="badge">3d left</span></div>
-              </li>
-              <li class="card-face pink">
-                <div class="card-top"><span class="glyph"><svg class="i"><use href="#i-film" /></svg></span>Cinema Club</div>
-              </li>
-              <li class="card-face orange">
-                <div class="card-top"><span class="glyph"><svg class="i"><use href="#i-cup" /></svg></span>Coffee Club</div>
-              </li>
-              <li class="card-face indigo">
-                <svg class="i watermark" aria-hidden="true"><use href="#i-dumbbell" /></svg>
-                <div class="card-top"><span class="glyph"><svg class="i"><use href="#i-dumbbell" /></svg></span>City Gym</div>
-                <div class="card-number">GYM-MEMBER-2025-00412</div>
-                <div class="card-fields">
-                  <div><span>Location</span>Union Square</div>
-                  <div><span>Expires</span>May 13, 2027</div>
-                </div>
-                <div class="mini-code">
-                  <svg viewBox="0 0 25 25" shape-rendering="crispEdges" aria-hidden="true"><path d="M0 0h7v1h-7zM8 0h1v1h-1zM11 0h1v1h-1zM15 0h2v1h-2zM18 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM10 1h1v1h-1zM13 1h2v1h-2zM16 1h1v1h-1zM18 1h1v1h-1zM24 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h1v1h-1zM11 2h1v1h-1zM14 2h3v1h-3zM18 2h1v1h-1zM20 2h3v1h-3zM24 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM9 3h3v1h-3zM14 3h1v1h-1zM18 3h1v1h-1zM20 3h3v1h-3zM24 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h2v1h-2zM12 4h4v1h-4zM18 4h1v1h-1zM20 4h3v1h-3zM24 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM15 5h1v1h-1zM18 5h1v1h-1zM24 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h7v1h-7zM10 7h1v1h-1zM12 7h1v1h-1zM14 7h3v1h-3zM0 8h1v1h-1zM2 8h1v1h-1zM6 8h2v1h-2zM9 8h6v1h-6zM16 8h1v1h-1zM19 8h1v1h-1zM22 8h1v1h-1zM24 8h1v1h-1zM5 9h1v1h-1zM9 9h6v1h-6zM21 9h2v1h-2zM0 10h3v1h-3zM4 10h1v1h-1zM6 10h1v1h-1zM10 10h2v1h-2zM15 10h3v1h-3zM19 10h3v1h-3zM23 10h2v1h-2zM0 11h1v1h-1zM9 11h1v1h-1zM12 11h2v1h-2zM21 11h2v1h-2zM0 12h3v1h-3zM4 12h1v1h-1zM6 12h1v1h-1zM9 12h1v1h-1zM11 12h3v1h-3zM15 12h1v1h-1zM17 12h1v1h-1zM19 12h1v1h-1zM23 12h1v1h-1zM1 13h2v1h-2zM4 13h1v1h-1zM9 13h1v1h-1zM12 13h1v1h-1zM19 13h2v1h-2zM22 13h1v1h-1zM24 13h1v1h-1zM0 14h3v1h-3zM6 14h1v1h-1zM8 14h1v1h-1zM10 14h1v1h-1zM12 14h5v1h-5zM18 14h2v1h-2zM23 14h2v1h-2zM2 15h2v1h-2zM5 15h1v1h-1zM7 15h3v1h-3zM11 15h2v1h-2zM14 15h2v1h-2zM17 15h1v1h-1zM19 15h1v1h-1zM23 15h2v1h-2zM0 16h2v1h-2zM6 16h2v1h-2zM10 16h1v1h-1zM13 16h2v1h-2zM16 16h5v1h-5zM22 16h1v1h-1zM8 17h3v1h-3zM13 17h2v1h-2zM16 17h1v1h-1zM20 17h3v1h-3zM24 17h1v1h-1zM0 18h7v1h-7zM8 18h4v1h-4zM16 18h1v1h-1zM18 18h1v1h-1zM20 18h1v1h-1zM23 18h1v1h-1zM0 19h1v1h-1zM6 19h1v1h-1zM10 19h1v1h-1zM13 19h1v1h-1zM15 19h2v1h-2zM20 19h2v1h-2zM24 19h1v1h-1zM0 20h1v1h-1zM2 20h3v1h-3zM6 20h1v1h-1zM9 20h1v1h-1zM11 20h3v1h-3zM15 20h9v1h-9zM0 21h1v1h-1zM2 21h3v1h-3zM6 21h1v1h-1zM9 21h1v1h-1zM12 21h1v1h-1zM15 21h1v1h-1zM20 21h1v1h-1zM22 21h1v1h-1zM0 22h1v1h-1zM2 22h3v1h-3zM6 22h1v1h-1zM8 22h3v1h-3zM12 22h7v1h-7zM21 22h1v1h-1zM23 22h2v1h-2zM0 23h1v1h-1zM6 23h1v1h-1zM10 23h3v1h-3zM14 23h1v1h-1zM19 23h1v1h-1zM22 23h1v1h-1zM24 23h1v1h-1zM0 24h7v1h-7zM8 24h3v1h-3zM13 24h8v1h-8zM22 24h3v1h-3z" /></svg>
-                </div>
-              </li>
-            </ul>
+            <div class="stack-wrap">
+              <ul class="folder-chips" aria-hidden="true">
+                <li class="selected">All</li>
+                <li>Leisure</li>
+                <li>Shopping</li>
+                <li>Food and Drink</li>
+                <li>Sport and Health</li>
+              </ul>
+              <ul class="stack" aria-label="Example cards in ID Wallet">
+                <li class="card-face purple">
+                  <div class="card-top"><span class="glyph"><svg class="i"><use href="#i-tram" /></svg></span><span class="card-name">Metro Pass<small>Transport and Travel</small></span></div>
+                </li>
+                <li class="card-face green">
+                  <div class="card-top"><span class="glyph"><svg class="i"><use href="#i-cart" /></svg></span><span class="card-name">Supermarket Bonus<small>Shopping</small></span></div>
+                </li>
+                <li class="card-face teal">
+                  <div class="card-top"><span class="glyph"><svg class="i"><use href="#i-books" /></svg></span><span class="card-name">Public Library<small>Leisure</small></span><span class="badge">3d left</span></div>
+                </li>
+                <li class="card-face pink">
+                  <div class="card-top"><span class="glyph"><svg class="i"><use href="#i-film" /></svg></span><span class="card-name">Cinema Club<small>Leisure</small></span></div>
+                </li>
+                <li class="card-face orange">
+                  <div class="card-top"><span class="glyph"><svg class="i"><use href="#i-cup" /></svg></span><span class="card-name">Coffee Club<small>Food and Drink</small></span></div>
+                </li>
+                <li class="card-face indigo">
+                  <svg class="i watermark" aria-hidden="true"><use href="#i-dumbbell" /></svg>
+                  <div class="card-top"><span class="glyph"><svg class="i"><use href="#i-dumbbell" /></svg></span><span class="card-name">City Gym<small>Sport and Health</small></span></div>
+                  <div class="card-number">GYM-MEMBER-2025-00412</div>
+                  <div class="card-fields">
+                    <div><span>Location</span>Union Square</div>
+                    <div><span>Expires</span>Jul 17, 2027</div>
+                  </div>
+                  <div class="mini-code">
+                    <svg viewBox="0 0 25 25" shape-rendering="crispEdges" aria-hidden="true"><path d="M0 0h7v1h-7zM8 0h1v1h-1zM11 0h1v1h-1zM15 0h2v1h-2zM18 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM10 1h1v1h-1zM13 1h2v1h-2zM16 1h1v1h-1zM18 1h1v1h-1zM24 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h1v1h-1zM11 2h1v1h-1zM14 2h3v1h-3zM18 2h1v1h-1zM20 2h3v1h-3zM24 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM9 3h3v1h-3zM14 3h1v1h-1zM18 3h1v1h-1zM20 3h3v1h-3zM24 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h2v1h-2zM12 4h4v1h-4zM18 4h1v1h-1zM20 4h3v1h-3zM24 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM15 5h1v1h-1zM18 5h1v1h-1zM24 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h7v1h-7zM10 7h1v1h-1zM12 7h1v1h-1zM14 7h3v1h-3zM0 8h1v1h-1zM2 8h1v1h-1zM6 8h2v1h-2zM9 8h6v1h-6zM16 8h1v1h-1zM19 8h1v1h-1zM22 8h1v1h-1zM24 8h1v1h-1zM5 9h1v1h-1zM9 9h6v1h-6zM21 9h2v1h-2zM0 10h3v1h-3zM4 10h1v1h-1zM6 10h1v1h-1zM10 10h2v1h-2zM15 10h3v1h-3zM19 10h3v1h-3zM23 10h2v1h-2zM0 11h1v1h-1zM9 11h1v1h-1zM12 11h2v1h-2zM21 11h2v1h-2zM0 12h3v1h-3zM4 12h1v1h-1zM6 12h1v1h-1zM9 12h1v1h-1zM11 12h3v1h-3zM15 12h1v1h-1zM17 12h1v1h-1zM19 12h1v1h-1zM23 12h1v1h-1zM1 13h2v1h-2zM4 13h1v1h-1zM9 13h1v1h-1zM12 13h1v1h-1zM19 13h2v1h-2zM22 13h1v1h-1zM24 13h1v1h-1zM0 14h3v1h-3zM6 14h1v1h-1zM8 14h1v1h-1zM10 14h1v1h-1zM12 14h5v1h-5zM18 14h2v1h-2zM23 14h2v1h-2zM2 15h2v1h-2zM5 15h1v1h-1zM7 15h3v1h-3zM11 15h2v1h-2zM14 15h2v1h-2zM17 15h1v1h-1zM19 15h1v1h-1zM23 15h2v1h-2zM0 16h2v1h-2zM6 16h2v1h-2zM10 16h1v1h-1zM13 16h2v1h-2zM16 16h5v1h-5zM22 16h1v1h-1zM8 17h3v1h-3zM13 17h2v1h-2zM16 17h1v1h-1zM20 17h3v1h-3zM24 17h1v1h-1zM0 18h7v1h-7zM8 18h4v1h-4zM16 18h1v1h-1zM18 18h1v1h-1zM20 18h1v1h-1zM23 18h1v1h-1zM0 19h1v1h-1zM6 19h1v1h-1zM10 19h1v1h-1zM13 19h1v1h-1zM15 19h2v1h-2zM20 19h2v1h-2zM24 19h1v1h-1zM0 20h1v1h-1zM2 20h3v1h-3zM6 20h1v1h-1zM9 20h1v1h-1zM11 20h3v1h-3zM15 20h9v1h-9zM0 21h1v1h-1zM2 21h3v1h-3zM6 21h1v1h-1zM9 21h1v1h-1zM12 21h1v1h-1zM15 21h1v1h-1zM20 21h1v1h-1zM22 21h1v1h-1zM0 22h1v1h-1zM2 22h3v1h-3zM6 22h1v1h-1zM8 22h3v1h-3zM12 22h7v1h-7zM21 22h1v1h-1zM23 22h2v1h-2zM0 23h1v1h-1zM6 23h1v1h-1zM10 23h3v1h-3zM14 23h1v1h-1zM19 23h1v1h-1zM22 23h1v1h-1zM24 23h1v1h-1zM0 24h7v1h-7zM8 24h3v1h-3zM13 24h8v1h-8zM22 24h3v1h-3z" /></svg>
+                  </div>
+                </li>
+              </ul>
+            </div>
           </div>
         </div>
       </section>
@@ -122,12 +141,13 @@
           </div>
         </div>
         <ul class="shots" tabindex="0" aria-label="App screenshots">
-          <li><img src="assets/screenshots/01-wallet.jpg" width="552" height="1200" loading="lazy" alt="Home screen with a stack of colorful cards: Metro Pass, Supermarket Bonus, Public Library, Cinema Club, Coffee Club and City Gym." /></li>
-          <li><img src="assets/screenshots/02-apple-wallet.jpg" width="552" height="1200" loading="lazy" alt="A card's screen with a large QR code and the Add to Apple Wallet button." /></li>
-          <li><img src="assets/screenshots/03-scan.jpg" width="552" height="1200" loading="lazy" alt="The scanner reading a code with the camera, with Photos and Type options." /></li>
-          <li><img src="assets/screenshots/04-checkout.jpg" width="552" height="1200" loading="lazy" alt="A QR code shown full screen at maximum brightness for scanning." /></li>
-          <li><img src="assets/screenshots/05-customize.jpg" width="552" height="1200" loading="lazy" alt="The card editor with a live preview, colors and icons." /></li>
-          <li><img src="assets/screenshots/06-dark-mode.jpg" width="552" height="1200" loading="lazy" alt="The card stack in Dark Mode." /></li>
+          <li><img src="assets/screenshots/01-wallet.jpg" width="552" height="1200" loading="lazy" alt="Home screen with a row of folders above a stack of colorful cards: Metro Pass, Supermarket Bonus, Public Library, Cinema Club, Coffee Club and City Gym." /></li>
+          <li><img src="assets/screenshots/02-checkout.jpg" width="552" height="1200" loading="lazy" alt="City Gym's QR code shown full screen at maximum brightness for scanning." /></li>
+          <li><img src="assets/screenshots/03-folders.jpg" width="552" height="1200" loading="lazy" alt="The Leisure folder in Dark Mode with Public Library, Cinema Club and an expired Jazz Festival ticket." /></li>
+          <li><img src="assets/screenshots/04-arrival.jpg" width="552" height="1200" loading="lazy" alt="An arrival reminder for City Gym over the Home Screen, with ID Wallet widgets below it." /></li>
+          <li><img src="assets/screenshots/05-apple-wallet.jpg" width="552" height="1200" loading="lazy" alt="Coffee Club's screen with its barcode, expiry date, folder and the Add to Apple Wallet button." /></li>
+          <li><img src="assets/screenshots/06-scan.jpg" width="552" height="1200" loading="lazy" alt="The scanner reading a City Gym membership card with the camera, with Photos and Type options." /></li>
+          <li><img src="assets/screenshots/07-customize.jpg" width="552" height="1200" loading="lazy" alt="The card editor with a live preview of Cinema Club, colors and icons." /></li>
         </ul>
       </section>
 
@@ -142,17 +162,22 @@
             <li class="feature surface">
               <span class="icon-badge" style="--badge: #0a7bdb"><svg class="i"><use href="#i-scan" /></svg></span>
               <h3>Scan in seconds</h3>
-              <p>Point the camera at a code, pick a screenshot from Photos, or type the number. QR codes and common barcodes — EAN, UPC, Code 128, Code 39, PDF417, Aztec and more — are recognized.</p>
-            </li>
-            <li class="feature surface">
-              <span class="icon-badge" style="--badge: #1d1d1f"><svg class="i"><use href="#i-wallet" /></svg></span>
-              <h3>Add to Apple Wallet</h3>
-              <p>Turn any card into a Wallet pass. It appears on your Lock Screen near the place you set and goes with you on Apple Watch.</p>
+              <p>Point the camera at a code, pick a screenshot from Photos, or type the number. ID Wallet fills in the card's name and expiry date from the same picture. QR, EAN, UPC, Code 128, Code 39, PDF417, Aztec, Data Matrix and more.</p>
             </li>
             <li class="feature surface">
               <span class="icon-badge" style="--badge: #f08a0b"><svg class="i"><use href="#i-sun" /></svg></span>
               <h3>Ready at checkout</h3>
               <p>Tap a code to show it full screen at maximum brightness. The screen stays awake, and barcodes can be rotated for a bigger scan target.</p>
+            </li>
+            <li class="feature surface">
+              <span class="icon-badge" style="--badge: #1aa7d6"><svg class="i"><use href="#i-folder" /></svg></span>
+              <h3>Folders</h3>
+              <p>Shopping, sport, travel — put cards in folders and switch between them with a tap. With Apple Intelligence, ID Wallet suggests a folder for each card, right on your iPhone.</p>
+            </li>
+            <li class="feature surface">
+              <span class="icon-badge" style="--badge: #1d1d1f"><svg class="i"><use href="#i-wallet" /></svg></span>
+              <h3>Add to Apple Wallet</h3>
+              <p>Turn any card into a Wallet pass. It shows up on your Lock Screen near the place you set and goes with you on Apple Watch.</p>
             </li>
             <li class="feature surface">
               <span class="icon-badge" style="--badge: #9a4ad8"><svg class="i"><use href="#i-palette" /></svg></span>
@@ -162,7 +187,7 @@
             <li class="feature surface">
               <span class="icon-badge" style="--badge: #0a9c94"><svg class="i"><use href="#i-widgets" /></svg></span>
               <h3>Widgets</h3>
-              <p>Keep your favorite or most recent cards on the Home Screen and Lock Screen. Codes stay hidden while your iPhone is locked.</p>
+              <p>Keep your favorite or most recent cards on the Home Screen and Lock Screen, and tap one to show its code. Codes stay hidden while your iPhone is locked.</p>
             </li>
             <li class="feature surface">
               <span class="icon-badge" style="--badge: #e8336a"><svg class="i"><use href="#i-wave" /></svg></span>
@@ -175,16 +200,37 @@
               <p>Get a notification three days before a card expires and on the day itself, so a membership never runs out by surprise.</p>
             </li>
             <li class="feature surface">
-              <span class="icon-badge" style="--badge: #1b9bd8"><svg class="i"><use href="#i-cloud" /></svg></span>
-              <h3>iCloud sync</h3>
-              <p>Cards sync automatically across your iPhones signed in to the same Apple Account. Nothing to set up.</p>
-            </li>
-            <li class="feature surface">
-              <span class="icon-badge" style="--badge: #4f4cc9"><svg class="i"><use href="#i-contrast" /></svg></span>
-              <h3>Light &amp; Dark</h3>
-              <p>Looks great in Light and Dark Mode, with accent colors to match your style.</p>
+              <span class="icon-badge" style="--badge: #4f4cc9"><svg class="i"><use href="#i-globe" /></svg></span>
+              <h3>Your look, your language</h3>
+              <p>Light and Dark Mode, six accent colors, and seven languages: English, German, French, Ukrainian, Spanish, Japanese and Portuguese.</p>
             </li>
           </ul>
+        </div>
+      </section>
+
+      <section class="section" id="pro" aria-labelledby="pro-title">
+        <div class="wrap">
+          <div class="pro-band">
+            <div>
+              <p class="section-label">One-time purchase</p>
+              <h2 id="pro-title">ID Wallet <span class="pro-tag large">PRO</span></h2>
+              <p>
+                More privacy, iCloud sync and smart reminders for your cards. Pay once, keep it for
+                good.
+              </p>
+              <p class="fine-print">
+                The price is shown in the app in your currency. Already bought Pro? Tap Restore
+                Purchases in Settings.
+              </p>
+            </div>
+            <ul class="benefits">
+              <li><svg class="i"><use href="#i-faceid" /></svg><div><strong>Face ID lock</strong>Lock the whole app, or only the cards you choose, like IDs and memberships. Unlock with Face ID, Touch ID or your passcode.</div></li>
+              <li><svg class="i"><use href="#i-pin" /></svg><div><strong>Arrival reminders</strong>Get a notification with the right card when you arrive at the gym, the store or the library.</div></li>
+              <li><svg class="i"><use href="#i-cloud" /></svg><div><strong>iCloud sync</strong>Your cards and folders on all your devices signed in to the same Apple Account.</div></li>
+              <li><svg class="i"><use href="#i-infinity" /></svg><div><strong>No subscription</strong>Pro unlocks on all your devices with the same Apple Account.</div></li>
+              <li><svg class="i"><use href="#i-family" /></svg><div><strong>Family Sharing</strong>Up to five family members get Pro too.</div></li>
+            </ul>
+          </div>
         </div>
       </section>
 
@@ -196,8 +242,8 @@
               <h2 id="wallet-title"><span class="gradient-text">Pay once per pass</span></h2>
               <p>
                 Adding a card to Apple Wallet is a one-time purchase for that pass, with the price
-                shown in the app in your currency. Everything else is included, and there are no
-                subscriptions.
+                shown in the app in your currency. Your cards, scanning, folders, widgets, Siri and
+                expiry reminders come with the app.
               </p>
             </div>
             <ol class="steps">
@@ -216,9 +262,9 @@
             <h2 id="privacy-title"><span class="gradient-text">Private by design</span></h2>
             <p>Your cards are yours. ID Wallet works without an account and keeps your data with you and Apple.</p>
             <ul class="checks">
-              <li><svg class="i"><use href="#i-check" /></svg>No account, sign-in, or personal details needed</li>
-              <li><svg class="i"><use href="#i-check" /></svg>No ads, analytics, or tracking</li>
-              <li><svg class="i"><use href="#i-check" /></svg>Cards are stored in your own iCloud — we can't see them</li>
+              <li><svg class="i"><use href="#i-check" /></svg>No account, ads, analytics or tracking</li>
+              <li><svg class="i"><use href="#i-check" /></svg>Cards stay on your iPhone — with ID Wallet Pro, in your own iCloud. We can't see them</li>
+              <li><svg class="i"><use href="#i-check" /></svg>Codes, names and dates are read on your iPhone, and folders are sorted there too</li>
               <li><svg class="i"><use href="#i-check" /></svg>Our server sees a card only to sign a pass you add to Wallet, and doesn't keep it</li>
             </ul>
             <div class="button-row">
@@ -249,8 +295,9 @@
           <a href="mailto:volodymyr.sichka@gmail.com">Contact</a>
         </nav>
         <p class="legal">
-          © 2026 Volodymyr Sichka. Apple, Apple Wallet, Apple Watch, iCloud, iPhone and Siri are
-          trademarks of Apple Inc., registered in the U.S. and other countries and regions.
+          © 2026 Volodymyr Sichka. Apple, Apple Wallet, Apple Watch, Apple Intelligence, Face ID,
+          iCloud, iPhone, Siri and Touch ID are trademarks of Apple Inc., registered in the U.S. and
+          other countries and regions.
         </p>
       </div>
     </footer>

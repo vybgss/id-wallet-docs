@@ -1,0 +1,13 @@
+{
+  "name": "ID Wallet",
+  "short_name": "ID Wallet",
+  "description": "Loyalty cards, memberships, tickets and passes on your iPhone. Show them in a tap or add them to Apple Wallet.",
+  "start_url": "marketing.html",
+  "display": "browser",
+  "background_color": "#dce2f4",
+  "theme_color": "#f7f1f6",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
