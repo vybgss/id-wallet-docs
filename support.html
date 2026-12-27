@@ -92,8 +92,8 @@
               <p>
                 QR codes, Data Matrix and common barcodes: EAN-13, EAN-8, UPC-E, Code 128, Code 39,
                 Code 93, ITF-14, PDF417 and Aztec. When you type a number, ID Wallet picks the barcode
-                type for you (13 digits — EAN-13, 8 digits — EAN-8, other numbers — Code 128), and you
-                can change it in the editor.
+                type for you: 13 digits — EAN-13, 8 digits — EAN-8, other numbers of 6 to 24 digits —
+                Code 128. Anything else becomes a QR code. You can change the type in the editor.
               </p>
             </div>
           </details>
@@ -105,7 +105,8 @@
                 code — on your iPhone — and fills in the card's name, expiry date and icon. It only fills
                 empty fields, so check them before you tap <strong>Add</strong>. It works when the name
                 and the code are in the same picture; a screenshot of just the code gives you the code
-                only. On iOS 26 with Apple Intelligence, the model on your iPhone picks the name and icon.
+                only. On iOS 26 or later with Apple Intelligence, the model on your iPhone picks the name
+                and icon.
               </p>
             </div>
           </details>
@@ -199,8 +200,9 @@
                 <strong>+</strong> and choose <strong>Sort Automatically</strong>. Apple Intelligence
                 suggests a folder for each card that isn't in one yet, from its name and place, on your
                 iPhone — nothing leaves it. Nothing changes until you confirm, cards already in a folder
-                stay where they are, and you can rename the new folders later. Without Apple
-                Intelligence, the option isn't shown.
+                stay where they are, cards it can't place are listed and stay in <strong>All</strong>,
+                and you can rename the new folders later. Without Apple Intelligence, the option isn't
+                shown.
               </p>
             </div>
           </details>
@@ -466,10 +468,11 @@
             <summary>I deleted a card, but it came back.<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
             <div class="answer">
               <p>
-                With iCloud sync on, deleting a card deletes it on your other devices too. If it came
-                back, it was still on a device with an older version of ID Wallet, which doesn't know
-                about deleted cards, and synced back from there. Update the app there, or delete the card
-                on each device where it appears.
+                With iCloud sync on, deleting a card deletes it on your other devices too. An older
+                version of ID Wallet doesn't know about deleted cards, so a device that still has one
+                keeps showing the card: update the app there, or delete the card on that device too. A
+                card also comes back if you edited it on another device after deleting it, because the
+                later change wins; just delete it again.
               </p>
             </div>
           </details>
@@ -517,9 +520,10 @@
             <div class="answer">
               <p>
                 Codes are hidden while your iPhone is locked, so nobody can use them from your Lock Screen
-                or StandBy; unlock your iPhone to see them. Lock Screen widgets show only a card's icon and
-                name; tap one to open the code. Locked cards never show their code in a widget, and with
-                the app lock on, no widget does.
+                or StandBy; unlock your iPhone to see them. Lock Screen widgets never show a code, only a
+                card's icon and name and, if it expires soon, how many days are left; tap one to open the
+                code. Locked cards never show their code in a widget, and with the app lock on, no widget
+                does.
               </p>
             </div>
           </details>
@@ -650,8 +654,9 @@
             <div class="answer">
               <p>
                 Fill the viewfinder with the code, hold your iPhone steady, and turn on the flashlight in
-                low light. Glossy cards scan better at a slight angle. If it still doesn't work, choose
-                <strong>Enter Manually</strong> and type the number printed under the barcode.
+                low light. Glossy cards scan better at a slight angle. If it still doesn't work, tap
+                <strong>Type</strong> at the bottom of the scanner and enter the number printed under the
+                barcode.
               </p>
             </div>
           </details>
@@ -689,9 +694,9 @@
             <summary>I didn't get an arrival reminder.<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
             <div class="answer">
               <p>
-                Check that the card has a location and <strong>Remind on Arrival</strong> is on, that
-                ID Wallet may use your location with <strong>Precise Location</strong> on and send
-                notifications, and that Focus doesn't silence it. iOS notices an arrival when you get to
+                Check that the card has a location, hasn't expired and has
+                <strong>Remind on Arrival</strong> on, that ID Wallet may use your location with
+                <strong>Precise Location</strong> on and send notifications, and that Focus doesn't silence it. iOS notices an arrival when you get to
                 the place, which can take a moment, and only if you weren't there already.
               </p>
             </div>
