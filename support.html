@@ -306,6 +306,7 @@
               <ul>
                 <li><strong>Face ID lock:</strong> lock the whole app, or only the cards you choose, with Face ID, Touch ID or your passcode.</li>
                 <li><strong>Arrival reminders:</strong> a notification with the right card when you arrive at its place.</li>
+                <li><strong>Nearby widget:</strong> the card for the place you're at, on your Home Screen or Lock Screen.</li>
                 <li><strong>iCloud sync:</strong> your cards and folders on all your devices signed in to the same Apple Account.</li>
               </ul>
               <p>
@@ -342,10 +343,31 @@
                 notification with the card; tap it to show the code full screen.
               </p>
               <p>
-                iOS watches for your arrival on your iPhone, so ID Wallet never sees where you are. It
+                iOS watches for your arrival on your iPhone and doesn't tell ID Wallet where you are. It
                 needs location access while using the app with <strong>Precise Location</strong> on, and
                 notifications. Up to 20 cards can have arrival reminders; if you turn on more, the cards
                 you used most recently get them.
+              </p>
+              <p>
+                To stop them for all cards at once, for example because the Nearby widget already shows
+                you the right card, turn off <strong>Settings → Arrival Reminders</strong>. Your cards
+                keep their choice for when you turn it on again.
+              </p>
+            </div>
+          </details>
+          <details class="faq">
+            <summary>How does the Nearby widget work?<svg class="i" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <div class="answer">
+              <p>
+                It shows the card whose place you're at, with its code ready on the Home Screen. Anywhere
+                else, it shows the card you used most recently. Add a location to your cards, then add the
+                <strong>Nearby</strong> widget and allow location for ID Wallet and its widgets, with
+                <strong>Precise Location</strong> on.
+              </p>
+              <p>
+                iOS decides when a widget refreshes, so the card can change a few minutes after you
+                arrive. To check right away, tap the round button in the corner of the widget. Your
+                position is used only on your iPhone and isn't stored.
               </p>
             </div>
           </details>
@@ -373,7 +395,7 @@
             <div class="answer">
               <p>
                 For example, after a refund. Your cards stay on your iPhone. Locks you set stay on and keep
-                protecting your codes; you can only turn them off. Arrival reminders and iCloud sync stop,
+                protecting your codes; you can only turn them off. Arrival reminders, the Nearby widget and iCloud sync stop,
                 and the cards already in iCloud stay there until Pro is active again.
               </p>
             </div>
@@ -390,10 +412,10 @@
               <p>There are two kinds of in-app purchases, and no subscriptions:</p>
               <ul>
                 <li><strong>Apple Wallet pass:</strong> each card you add to Apple Wallet is a one-time purchase for that pass.</li>
-                <li><strong>ID Wallet Pro:</strong> a one-time purchase for the Face ID lock, arrival reminders and iCloud sync.</li>
+                <li><strong>ID Wallet Pro:</strong> a one-time purchase for the Face ID lock, arrival reminders, the Nearby widget and iCloud sync.</li>
               </ul>
               <p>
-                Cards, scanning, folders, widgets, Siri and expiry reminders come with the app.
+                Cards, scanning, folders, the Card and Cards widgets, Siri and expiry reminders come with the app.
               </p>
             </div>
           </details>
@@ -510,7 +532,7 @@
             <div class="answer">
               <ol>
                 <li>Touch and hold the Home Screen (or the Lock Screen and tap <strong>Customize</strong>), then tap <strong>Edit</strong> → <strong>Add Widget</strong> and choose <strong>ID Wallet</strong>.</li>
-                <li>Pick <strong>Card</strong> for one card (Home Screen or Lock Screen) or <strong>Cards</strong> for four (medium) or six (large).</li>
+                <li>Pick <strong>Card</strong> for one card (Home Screen or Lock Screen) or <strong>Cards</strong> for four (medium) or six (large). <strong>Nearby</strong>, which shows the card for the place you're at, is part of <a href="#pro">ID Wallet Pro</a>.</li>
                 <li>To choose specific cards, touch and hold the widget and tap <strong>Edit Widget</strong>. Otherwise it shows the cards you used most recently.</li>
               </ol>
             </div>
@@ -607,9 +629,10 @@
             <div class="answer">
               <p>
                 To show where you are on the map when you add a place to a card — you can also search for
-                the place instead — and for arrival reminders, which need Precise Location. iOS checks
-                your arrival on your iPhone; ID Wallet never sees where you are and doesn't track your
-                location in the background.
+                the place instead — and for arrival reminders and the Nearby widget, which need Precise
+                Location. For arrival reminders, iOS checks your arrival on your iPhone, and ID Wallet
+                doesn't see where you are. The Nearby widget compares your position with your cards'
+                places on your iPhone; it isn't stored or sent anywhere.
               </p>
             </div>
           </details>
@@ -638,7 +661,8 @@
                 Open the iPhone <strong>Settings</strong> app, scroll down to <strong>Apps → ID Wallet</strong>
                 (on older iOS versions, just <strong>ID Wallet</strong>), and turn on Camera, Location or
                 Notifications. For arrival reminders, choose <strong>Location → While Using the
-                App</strong> and turn on <strong>Precise Location</strong>. Face ID for ID Wallet is in
+                App</strong> and turn on <strong>Precise Location</strong>. For the Nearby widget, choose
+                <strong>While Using the App or Widgets</strong>. Face ID for ID Wallet is in
                 <strong>Settings → Face ID &amp; Passcode → Other Apps</strong>.
               </p>
             </div>
@@ -695,7 +719,8 @@
             <div class="answer">
               <p>
                 Check that the card has a location, hasn't expired and has
-                <strong>Remind on Arrival</strong> on, that ID Wallet may use your location with
+                <strong>Remind on Arrival</strong> on, that <strong>Arrival Reminders</strong> is on in
+                ID Wallet's Settings, that ID Wallet may use your location with
                 <strong>Precise Location</strong> on and send notifications, and that Focus doesn't silence it. iOS notices an arrival when you get to
                 the place, which can take a moment, and only if you weren't there already.
               </p>
